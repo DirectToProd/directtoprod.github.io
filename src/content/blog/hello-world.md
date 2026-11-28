@@ -4,24 +4,18 @@ description: 'Why I am starting this blog, and what I plan to write about.'
 pubDate: '2026-11-28'
 ---
 
-I spend my days building an AI product that real people talk to. The demo version of that work is easy. The production version is not.
+I build an AI product that real people talk to every day. Getting it to work in a demo took a few weeks. Getting it to work for actual users is the job I still have.
 
-In a demo, the model answers well, the latency looks fine, and nobody tries anything strange. In production, a prompt change that looked better in testing makes replies worse for a group of users you did not think about. A judge model that scores your replies turns out to disagree with what users actually do. A slow database call hides inside a p99 latency spike for a week.
+Demos are kind. The model answers well, nobody waits long, and nobody types anything strange. Production is less kind. A prompt change that looked better in testing makes replies worse for a group of users I never thought about. The judge model that scores replies disagrees with what users actually do. A slow database call hides inside a latency spike for a week, and nobody notices.
 
-Most of what I know about AI engineering came from moments like these, not from tutorials. This blog is where I will write them down.
+I learned most of what I know about AI engineering from moments like that. I keep notes on them anyway, so I am going to start publishing the notes.
 
-## What to expect
+## What I will write about
 
-I plan to write about three things:
+Mostly AI engineering: prompts, agents, evals, and what LLMs cost once the traffic is real. Some backend posts too. In my experience the model is rarely the part that breaks. And postmortems, for the failures that are worth explaining.
 
-- AI engineering: prompts, agents, evals, observability, and what LLMs cost at scale.
-- Backend engineering: the systems around the model, and how they fail.
-- Postmortems: real incidents, what caused them, and what I changed afterward.
+I will try to show the actual code and numbers. If a post is only opinion, I will say so.
 
-The posts will be practical. When I can, I will show the code, the numbers, and the mistake.
+## The name
 
-## Why "DirectToProd"
-
-Because production is where you learn what your system really does. I do not recommend skipping the tests. But I do recommend paying more attention to production than to your demo.
-
-More soon.
+DirectToProd is half a joke. I do not skip tests, and I do not recommend it. But one day of production logs taught me more than a month of staging. I want this blog to stay close to that.
