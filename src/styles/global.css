@@ -1,19 +1,19 @@
 :root {
-	--bg: #f4f7f6;
-	--surface: #e6ecea;
-	--ink: #0f1f1a;
-	--muted: #56635e;
-	--line: #d6dfdb;
-	--accent: #0b7a55;
+	--bg: #faf9f5;
+	--surface: #f0eee6;
+	--ink: #141413;
+	--muted: #5e5d59;
+	--line: #e8e6dc;
+	--accent: #141413;
 	color-scheme: light;
 }
 [data-theme='dark'] {
-	--bg: #0e1513;
-	--surface: #1a2421;
-	--ink: #e3ebe7;
-	--muted: #93a39c;
-	--line: #26332f;
-	--accent: #4fd49a;
+	--bg: #141413;
+	--surface: #1f1e1d;
+	--ink: #faf9f5;
+	--muted: #a3a29d;
+	--line: #30302e;
+	--accent: #faf9f5;
 	color-scheme: dark;
 }
 [data-theme='dark'] .astro-code,
@@ -69,12 +69,19 @@ a:hover {
 	font-size: 1.2rem;
 	line-height: 1.7;
 }
+.prose h2,
+.prose h3,
+article > h1 {
+	font-family: var(--font-sans);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+}
 .prose h2 {
-	font-size: 1.8rem;
+	font-size: 1.6rem;
 	margin-top: 2.5rem;
 }
 .prose h3 {
-	font-size: 1.4rem;
+	font-size: 1.25rem;
 	margin-top: 2rem;
 }
 .prose a {
