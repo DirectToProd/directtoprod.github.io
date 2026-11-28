@@ -1,10 +1,25 @@
 :root {
-	--bg: #f7f5ef;
-	--surface: #efece3;
-	--ink: #1a1915;
-	--muted: #6b685e;
-	--line: #dedad0;
-	--accent: #a8462a;
+	--bg: #f4f7f6;
+	--surface: #e6ecea;
+	--ink: #0f1f1a;
+	--muted: #56635e;
+	--line: #d6dfdb;
+	--accent: #0b7a55;
+	color-scheme: light;
+}
+[data-theme='dark'] {
+	--bg: #0e1513;
+	--surface: #1a2421;
+	--ink: #e3ebe7;
+	--muted: #93a39c;
+	--line: #26332f;
+	--accent: #4fd49a;
+	color-scheme: dark;
+}
+[data-theme='dark'] .astro-code,
+[data-theme='dark'] .astro-code span {
+	color: var(--shiki-dark) !important;
+	background-color: var(--shiki-dark-bg) !important;
 }
 body {
 	margin: 0;

@@ -8,7 +8,7 @@ export default defineConfig({
 	site: 'https://directtoprod.github.io',
 	integrations: [mdx(), sitemap()],
 	markdown: {
-		shikiConfig: { theme: 'github-light' },
+		shikiConfig: { themes: { light: 'github-light', dark: 'github-dark' } },
 	},
 	fonts: [
 		{

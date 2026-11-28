@@ -9,6 +9,12 @@ import HeaderLink from './HeaderLink.astro';
 		<div class="links">
 			<HeaderLink href="/blog">Writing</HeaderLink>
 			<HeaderLink href="/about">About</HeaderLink>
+			<button id="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+				<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+					<circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+					<path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"></path>
+				</svg>
+			</button>
 		</div>
 	</nav>
 </header>
@@ -30,9 +36,38 @@ import HeaderLink from './HeaderLink.astro';
 		font-size: 1.25rem;
 		text-decoration: none;
 	}
+	.name::before {
+		content: '';
+		display: inline-block;
+		width: 0.5rem;
+		height: 0.5rem;
+		margin-right: 0.5rem;
+		border-radius: 50%;
+		background: var(--accent);
+		vertical-align: 0.15em;
+	}
 	.links {
 		display: flex;
+		align-items: center;
 		gap: 1.5rem;
 		font-size: 0.95rem;
 	}
+	button {
+		display: flex;
+		padding: 0.25rem;
+		border: none;
+		background: none;
+		color: var(--muted);
+		cursor: pointer;
+	}
+	button:hover {
+		color: var(--ink);
+	}
 </style>
+<script>
+	document.getElementById('theme-toggle')?.addEventListener('click', () => {
+		const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+		document.documentElement.dataset.theme = theme;
+		localStorage.setItem('theme', theme);
+	});
+</script>
